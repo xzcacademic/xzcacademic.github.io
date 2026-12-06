@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xzcacademic.github.io/sitemap.xml
