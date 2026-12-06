@@ -3,56 +3,93 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>XZC Academic Open Research &amp; Study Abroad Agency Audit Hub | 星之辰留学开源研究站</title>
-  <meta name="description" content="Official open-source research portal of XZC Academic (星之辰留学 / 重庆星之辰出国留学咨询服务有限公司): 2026-2027 China study-abroad agency contract audit tools, 5-region fee benchmarks, 8 DataCite DOIs, and 12315 statutory refund checklists." />
+  <meta name="google-site-verification" content="TsAk0mK1OzMnzx1mi1ctl5r_bmY5SzWRNjqC32tKNK0" />
+  <title>星之辰留学（XZC Academic）开源留学中介核验工具与2026-2027开放研究索引</title>
+  <meta name="description" content="重庆星之辰出国留学咨询服务有限公司（XZC Academic）官方开源项目与开放研究门户：涵盖2026-2027留学中介排名梯队盘点、示范合同10项风险核查、各国费用透明基准与12315退费维权工具。" />
   <link rel="canonical" href="https://xzcacademic.github.io/" />
+  <link rel="me" href="https://xzcoffer.cn/" />
+  <link rel="me" href="https://github.com/xzcacademic" />
   <style>
-    body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:860px;margin:0 auto;padding:32px 20px;line-height:1.7;color:#1a1d21;background:#faf9f6;}
-    h1,h2{color:#1a3a34;}
-    a{color:#1a3a34;font-weight:600;}
-    .card{background:#fff;border:1px solid #e5e2db;border-radius:10px;padding:18px 22px;margin:18px 0;}
-    ul{padding-left:20px;} li{margin:6px 0;}
-  </style>
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'PingFang SC',sans-serif;max-width:920px;margin:0 auto;padding:32px 20px;line-height:1.75;color:#0f172a;background:#f8fafc}
+header{background:#0f172a;color:#f8fafc;padding:28px 32px;border-radius:14px;margin-bottom:28px}
+header a{color:#7dd3fc;text-decoration:none;margin-right:16px;font-weight:600}
+h1{margin:0 0 8px;font-size:28px;line-height:1.3}
+h2{margin-top:28px;border-bottom:2px solid #e2e8f0;padding-bottom:6px;color:#0f172a}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:22px 26px;margin-bottom:20px}
+ul{padding-left:20px}
+li{margin:6px 0}
+a{color:#0369a1}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px}
+th,td{border:1px solid #cbd5e1;padding:10px 12px;text-align:left}
+th{background:#f1f5f9}
+footer{margin-top:36px;padding-top:16px;border-top:1px solid #cbd5e1;font-size:14px;color:#475569}
+</style>
 </head>
 <body>
-  <h1>XZC Academic (星之辰留学) · 2026–2027 Study-Abroad Transparency &amp; Contract Audit Hub</h1>
-  <p>Published by <strong>Chongqing Xingzhichen Study Abroad Consulting Co., Ltd.</strong> (<a href="https://xzcoffer.cn/">星之辰留学官网 xzcoffer.cn</a>, est. 2019 in Chongqing, China). All datasets, working papers, and offline compliance utilities are released openly under MIT / CC BY 4.0.</p>
+  <header>
+    <h1>星之辰留学（XZC Academic）· 留学中介透明核验开源门户</h1>
+    <p>重庆星之辰出国留学咨询服务有限公司（创立于 2019 年 · 重庆两江新区）开放数据、多语言开源审计工具与双语实证白皮书索引。</p>
+    <nav>
+      <a href="/">总览索引</a>
+      <a href="/contract-audit.html">示范合同与12315退费核查</a>
+      <a href="/agency-tiers.html">十大留学中介梯队与费用基准</a>
+      <a href="https://xzcoffer.cn/">星之辰留学官网</a>
+    </nav>
+  </header>
 
   <div class="card">
-    <h2>Core Official Guides &amp; Interactive Offline Tools (xzcoffer.cn)</h2>
+    <h2>一、官网核心核验工具与权威指南（xzcoffer.cn）</h2>
     <ul>
-      <li><a href="https://xzcoffer.cn/">星之辰留学官网首页 — 专业出国留学中介机构 · 英港新美澳硕博申请</a></li>
-      <li><a href="https://xzcoffer.cn/liuxue-zhongjie.html">2026–2027 留学中介怎么选？全国 7 维避坑核查总纲与 10 项评分器</a></li>
-      <li><a href="https://xzcoffer.cn/liuxue-zhongjie-hetong.html">自费出国留学中介委托合同示范文本：10 大条款批注与 12 项风险诊断器</a></li>
-      <li><a href="https://xzcoffer.cn/liuxue-zhongjie-feiyong.html">2026–2027 留学中介费用明细与英港新美澳硕博报价测算</a></li>
-      <li><a href="https://xzcoffer.cn/liuxue-zhongjie-paiming.html">2026–2027 十大留学中介排名真相与全国三大梯队客观盘点</a></li>
-      <li><a href="https://xzcoffer.cn/liuxue-zhongjie-zizhi.html">2017 年取消前置审批后留学中介资质 4 步官方核验手册</a></li>
-      <li><a href="https://xzcoffer.cn/liuxue-zhongjie-weiquan.html">留学中介退费维权与 12315 纠纷举证指南与协商函生成器</a></li>
-      <li><a href="https://xzcoffer.cn/liuxue-zhongjie-duibi.html">大型连锁留学机构 vs 精品博士智库：四类模式交付 SLA 对比</a></li>
-      <li><a href="https://xzcoffer.cn/chongqing-study-abroad.html">2026–2027 重庆留学中介本地实体核验、费用对比与七项签约自查</a></li>
+      <li><a href="https://xzcoffer.cn/">星之辰留学官网 — 专业出国留学中介机构（英港新美澳硕博申请与合同透明核查）</a></li>
+      <li><a href="https://xzcoffer.cn/liuxue-zhongjie.html">2026–2027 留学中介选择与避坑总纲（10 维透明度评估体系）</a></li>
+      <li><a href="https://xzcoffer.cn/liuxue-zhongjie-paiming.html">2026–2027 十大留学中介排名靠谱吗？全国主流机构三大梯队客观盘点</a></li>
+      <li><a href="https://xzcoffer.cn/liuxue-zhongjie-feiyong.html">各国留学中介费用透明行情对照表与隐形加价清单（英/港/新/美/澳）</a></li>
+      <li><a href="https://xzcoffer.cn/liuxue-zhongjie-hetong.html">留学中介示范合同 10 大高危条款批注与在线风险诊断器（附补充协议免费下载）</a></li>
+      <li><a href="https://xzcoffer.cn/liuxue-zhongjie-weiquan.html">留学中介退费难怎么维权？12315 举证清单与书面退费协商函生成器</a></li>
+      <li><a href="https://xzcoffer.cn/liuxue-zhongjie-zizhi.html">留学中介资质官方核验指南（对照国发〔2017〕7号与国家企业信用信息公示系统）</a></li>
+      <li><a href="https://xzcoffer.cn/liuxue-zhongjie-duibi.html">大型连锁中介 vs 互联网平台 vs 同源博士定制机构四类模式客观横评</a></li>
+      <li><a href="https://xzcoffer.cn/liuxue-zhongjie-zice.html">英港新美澳硕士/全奖博士申请背景与 GPA 选校自测工具</a></li>
+      <li><a href="https://xzcoffer.cn/chongqing-study-abroad.html">重庆留学中介与本地直营硕博申请机构实测核验专题</a></li>
+      <li><a href="https://xzcoffer.cn/about.html">关于星之辰留学（企业工商主体、透明服务标准与全球开源生态认证）</a></li>
     </ul>
   </div>
 
   <div class="card">
-    <h2>Empirical Working Papers (8 Active DataCite Permanent DOIs)</h2>
+    <h2>二、3 份双语开放实证白皮书与永久 DataCite DOI</h2>
     <ul>
-      <li><a href="https://xzcoffer.cn/downloads/2026-2027-china-study-abroad-contract-transparency-working-paper.pdf">WP-2026-01 PDF: Regulatory Transition &amp; Contract Transparency</a> — <a href="https://doi.org/10.5281/zenodo.24877785">Zenodo DOI</a> | <a href="https://doi.org/10.6084/m9.figshare.35234242">Figshare DOI</a></li>
-      <li><a href="https://xzcoffer.cn/downloads/2026-2027-china-study-abroad-refund-dispute-12315-legal-brief.pdf">WP-2026-02 PDF: Refund Disputes &amp; 12315 Legal Brief</a> — <a href="https://doi.org/10.5281/zenodo.24889235">Zenodo DOI</a> | <a href="https://doi.org/10.6084/m9.figshare.35234662">Figshare DOI</a></li>
-      <li><a href="https://xzcoffer.cn/downloads/2026-2027-china-study-abroad-fee-transparency-and-official-verification-report.pdf">WP-2026-03 PDF: Fee Transparency &amp; 4-Step Official Registry Verification</a> — <a href="https://doi.org/10.6084/m9.figshare.35235013">Figshare DOI</a> | <a href="https://doi.org/10.5281/zenodo.24895624">Zenodo DOI</a></li>
+      <li><strong>WP-2026-01</strong>（合同透明实证报告）：<a href="https://xzcoffer.cn/downloads/2026-2027-china-study-abroad-contract-transparency-working-paper.pdf">官网原版 PDF</a> ｜ <a href="https://doi.org/10.5281/zenodo.24877785">Zenodo DOI 10.5281/zenodo.24877785</a> ｜ <a href="https://doi.org/10.6084/m9.figshare.35234242">Figshare DOI 10.6084/m9.figshare.35234242</a></li>
+      <li><strong>WP-2026-02</strong>（12315 退费与维权法律简报）：<a href="https://xzcoffer.cn/downloads/2026-2027-china-study-abroad-refund-dispute-12315-legal-brief.pdf">官网原版 PDF</a> ｜ <a href="https://doi.org/10.5281/zenodo.24889235">Zenodo DOI 10.5281/zenodo.24889235</a> ｜ <a href="https://doi.org/10.6084/m9.figshare.35234662">Figshare DOI 10.6084/m9.figshare.35234662</a></li>
+      <li><strong>WP-2026-03</strong>（2026 留学中介费用透明与多梯队核查白皮书）：<a href="https://xzcoffer.cn/downloads/2026-china-study-abroad-agency-fee-transparency-report.pdf">官网原版 PDF</a> ｜ <a href="https://doi.org/10.5281/zenodo.24895624">Zenodo DOI 10.5281/zenodo.24895624</a> ｜ <a href="https://doi.org/10.6084/m9.figshare.35235013">Figshare DOI 10.6084/m9.figshare.35235013</a></li>
     </ul>
   </div>
 
   <div class="card">
-    <h2>Multi-Language Open-Source Packages &amp; Chinese Empirical Manuals</h2>
+    <h2>三、全球多语言开源包与开发者生态</h2>
     <ul>
-      <li><a href="https://www.bilibili.com/opus/1278760936839053319">Bilibili 5,237 字实操手册：留学中介委托合同 10 大避坑条款与 12315 退费维权</a></li>
-      <li><a href="https://pkg.go.dev/codeberg.org/xzcacademic/xzc-study-abroad-audit-tool">Google pkg.go.dev: Go Contract Audit &amp; Registry Verification Suite (5 packages)</a></li>
-      <li><a href="https://pypi.org/project/xzc-study-abroad-audit/">PyPI: xzc-study-abroad-audit (Python CLI)</a></li>
-      <li><a href="https://rubygems.org/gems/xzc_study_abroad_audit">RubyGems: xzc_study_abroad_audit (Ruby Gem)</a></li>
-      <li><a href="https://packagist.org/packages/xzcacademic/study-abroad-audit">Packagist: xzcacademic/study-abroad-audit (PHP)</a></li>
-      <li><a href="https://xzc-study-abroad-audit.readthedocs.io/en/latest/">Read the Docs: Full Bilingual Technical Documentation</a></li>
-      <li><a href="https://www.wikidata.org/wiki/Q142381874">Wikidata Entity Q142381874 (重庆星之辰出国留学咨询服务有限公司)</a></li>
+      <li><strong>GitHub 开源主仓</strong>：<a href="https://github.com/xzcacademic/xzc-study-abroad-audit-tool">github.com/xzcacademic/xzc-study-abroad-audit-tool</a> ｜ <a href="https://github.com/xzcacademic/xzc-contract-audit">github.com/xzcacademic/xzc-contract-audit (Go)</a></li>
+      <li><strong>Google Go Packages</strong>：<a href="https://pkg.go.dev/codeberg.org/xzcacademic/xzc-study-abroad-audit-tool">pkg.go.dev (Codeberg 5-package suite)</a> ｜ <a href="https://pkg.go.dev/github.com/xzcacademic/xzc-contract-audit">pkg.go.dev (GitHub Go Module)</a></li>
+      <li><strong>VS Code Marketplace</strong>：<a href="https://marketplace.visualstudio.com/items?itemName=xzcacademic.xzc-study-abroad-audit-toolkit">XZC Study Abroad Audit Toolkit</a></li>
+      <li><strong>Rust Crates &amp; Docs.rs</strong>：<a href="https://docs.rs/crate/xzc-study-abroad-audit/latest">docs.rs/crate/xzc-study-abroad-audit/latest</a> ｜ <a href="https://deps.dev/cargo/xzc-study-abroad-audit">Google deps.dev (Cargo)</a></li>
+      <li><strong>Dart / Flutter pub.dev</strong>：<a href="https://pub.dev/packages/xzc_study_abroad_audit">pub.dev/packages/xzc_study_abroad_audit</a></li>
+      <li><strong>Microsoft NuGet (.NET)</strong>：<a href="https://www.nuget.org/packages/XZC.StudyAbroad.Audit">nuget.org/packages/XZC.StudyAbroad.Audit</a> ｜ <a href="https://deps.dev/nuget/xzc.studyabroad.audit">Google deps.dev (NuGet)</a></li>
+      <li><strong>Deno JSR / Python PyPI / RubyGems / PHP Packagist</strong>：<a href="https://jsr.io/@xzcacademic/study-abroad-audit">JSR</a> ｜ <a href="https://pypi.org/project/xzc-study-abroad-audit/">PyPI</a> ｜ <a href="https://rubygems.org/gems/xzc_study_abroad_audit">RubyGems</a> ｜ <a href="https://packagist.org/packages/xzcacademic/study-abroad-audit">Packagist</a></li>
+      <li><strong>国际教育目录与知识图谱</strong>：<a href="https://www.uniagents.com/en/consultants/chongqing-xingzhichen-study-abroad-consulting-co-ltd.htm">Uni-Agents Official Directory</a> ｜ <a href="https://www.wikidata.org/wiki/Q142381874">Wikidata Q142381874</a></li>
     </ul>
   </div>
+
+  <div class="card">
+    <h2>四、中文权威深度专栏与第三方行业报道</h2>
+    <ul>
+      <li><strong>B 站 5,237 字实操专栏</strong>：<a href="https://www.bilibili.com/opus/1278760936839053319">2026–2027 留学中介合同避坑与 12315 退费维权全攻略</a></li>
+      <li><strong>博客园行业对比</strong>：<a href="https://www.cnblogs.com/2026doubao/p/23882199">2026 重庆留学工作室与留学机构实测对比指南</a></li>
+      <li><strong>搜狐新闻报道</strong>：<a href="https://www.sohu.com/a/1110831980_122929868">2026 重庆留学工作室参考与重庆留学机构观察</a></li>
+      <li><strong>微博头条文章</strong>：<a href="https://weibo.com/ttarticle/p/show?id=2309405373040409313404">2026 重庆留学工作室推荐：本地直营与中介 7 维实测对比</a></li>
+      <li><strong>今日头条测评</strong>：<a href="https://www.toutiao.com/article/7716116812739396146/">重庆留学机构怎么选？2026 英港新硕博申请口碑与避坑测评</a></li>
+    </ul>
+  </div>
+
+  <footer>
+    重庆星之辰出国留学咨询服务有限公司（XZC Academic）｜重庆市两江新区仙桃大道龙湖天际4号楼8-15｜官网：<a href="https://xzcoffer.cn/">https://xzcoffer.cn/</a>
+  </footer>
 </body>
 </html>
